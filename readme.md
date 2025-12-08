@@ -26,7 +26,7 @@ It is **essential for training LLMs** because:
 * It handles unknown words effectively
 * It captures word structure accurately
 
-flowchart TD
+
     A[Input Text File: the-verdict.txt] --> B[Split into Words & Characters]
     B --> C[Count Adjacent Character Pairs]
     C --> D{Max Merges Reached?}
