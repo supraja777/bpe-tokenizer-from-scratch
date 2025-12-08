@@ -44,13 +44,13 @@ flowchart TD
 
 ## ⚙️ Features Implemented
 
-*✅ Train BPE on any text file
-*✅ Builds token vocabulary from learned merges
-*✅ Handles unknown tokens using `<unk>`
-*✅ Encode text → token IDs
-*✅ Decode token IDs → original text
-*✅ Fully customizable `num_merges`
-*✅ No libraries except `collections.Counter`
+✅ Train BPE on any text file
+✅ Builds token vocabulary from learned merges
+✅ Handles unknown tokens using `<unk>`
+✅ Encode text → token IDs
+✅ Decode token IDs → original text
+✅ Fully customizable `num_merges`
+✅ No libraries except `collections.Counter`
 
 ---
 
