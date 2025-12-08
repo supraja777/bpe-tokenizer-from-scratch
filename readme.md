@@ -27,18 +27,18 @@ It is **essential for training LLMs** because:
 * It captures word structure accurately
 
 
-    A[Input Text File: the-verdict.txt] --> B[Split into Words & Characters]
-    B --> C[Count Adjacent Character Pairs]
-    C --> D{Max Merges Reached?}
-    D -- No --> E[Find Most Frequent Pair]
-    E --> F[Merge Pair Across Corpus]
-    F --> C
-    D -- Yes --> G[Build Final Vocabulary]
-    G --> H[Token → ID Mapping]
-    H --> I[Encode Input Text]
-    I --> J[Token ID Sequence]
-    J --> K[Decode Tokens]
-    K --> L[Reconstructed Text Output]
+A[Input Text File: the-verdict.txt] --> B[Split into Words & Characters]
+B --> C[Count Adjacent Character Pairs]
+C --> D{Max Merges Reached?}
+D -- No --> E[Find Most Frequent Pair]
+E --> F[Merge Pair Across Corpus]
+F --> C
+D -- Yes --> G[Build Final Vocabulary]
+G --> H[Token → ID Mapping]
+H --> I[Encode Input Text]
+I --> J[Token ID Sequence]
+J --> K[Decode Tokens]
+K --> L[Reconstructed Text Output]
 
 ---
 
