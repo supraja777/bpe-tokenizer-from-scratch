@@ -1,11 +1,7 @@
 # 🧠 Simple Byte Pair Encoding (BPE) from Scratch – Python
-
-![alt text](image.png)
-
 This repository contains a **pure Python implementation of Byte Pair Encoding (BPE)** – the same subword tokenization technique used by modern LLMs like GPT, BERT, and LLaMA.
 
 No external libraries. No tokenizers.
-Just raw logic — built completely from scratch to understand how LLM tokenization really works.
 
 ---
 
@@ -89,15 +85,15 @@ class SimpleBPE:
 2. Run the script
 
 ```bash
-python bpe.py
+python byte-pair-encoding.py
 ```
 
 Example test in code:
 
 ```python
-token_ids = bpe.encode("Implemented Byte pair encoding@#$!~`?")
+token_ids = byte-pair-encoding.encode("Implemented Byte pair encoding@#$!~`?")
 print(token_ids)
-print(bpe.decode(token_ids))
+print(byte-pair-encoding.decode(token_ids))
 ```
 
 ---
